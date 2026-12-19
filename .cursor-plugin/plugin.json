@@ -1,0 +1,16 @@
+{
+  "name": "supercash",
+  "displayName": "Supercash",
+  "version": "0.1.0",
+  "description": "Supercash agent skill and staging/sandbox MCP server configuration for payments integration (Pix, card, Stripe, Pagar.me, PagBank, Bridge, Binance).",
+  "author": {
+    "name": "Supercash",
+    "url": "https://supercash.io"
+  },
+  "homepage": "https://github.com/super-cash/supercash-connectors",
+  "repository": "https://github.com/super-cash/supercash-connectors",
+  "license": "MIT",
+  "keywords": ["supercash", "payments", "pix", "mcp", "fintech"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

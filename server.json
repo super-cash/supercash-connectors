@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.super-cash/supercash",
+  "title": "Supercash",
+  "description": "Supercash MCP server for AI agents. Staging/sandbox release; production coming soon.",
+  "version": "0.1.0",
+  "websiteUrl": "https://staging.supercash.io/dashboard/",
+  "repository": {
+    "url": "https://github.com/super-cash/supercash-connectors",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.staging.supercash.io/mcp"
+    }
+  ]
+}

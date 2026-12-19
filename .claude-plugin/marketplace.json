@@ -1,0 +1,15 @@
+{
+  "name": "supercash",
+  "owner": {
+    "name": "Supercash",
+    "url": "https://supercash.io"
+  },
+  "plugins": [
+    {
+      "name": "supercash",
+      "source": "./",
+      "description": "Supercash agent skill and staging/sandbox MCP server configuration.",
+      "version": "0.1.0"
+    }
+  ]
+}

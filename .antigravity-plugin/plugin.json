@@ -1,0 +1,11 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "supercash",
+  "displayName": "Supercash",
+  "version": "0.1.0",
+  "description": "Supercash agent skill and staging/sandbox MCP server configuration for payments integration.",
+  "author": {
+    "name": "Supercash",
+    "url": "https://supercash.io"
+  }
+}
