@@ -11,8 +11,8 @@ Supercash is a payments platform with a generic payments API (Pix, card, Stripe,
 
 | Environment | MCP server | Developer portal | Status |
 | --- | --- | --- | --- |
-| `staging/sandbox` (default) | `https://mcp.staging.supercash.io/mcp` | `https://staging.supercash.io/dashboard/` | Live |
-| `production` | `https://mcp.supercash.io/mcp` | `https://supercash.io` | MCP coming soon |
+| `staging/sandbox` (default) | `https://mcp.staging.supercash.io/` | `https://staging.supercash.io/dashboard/` | Live |
+| `production` | `https://mcp.supercash.io/` | `https://supercash.io` | MCP coming soon |
 
 1. Confirm the intended environment before doing anything. If the user does not say, use `staging/sandbox`.
 2. The developer portal dashboard has an environment selector (`staging/sandbox` vs `production`). Keys and merchants belong to the environment they were created in.

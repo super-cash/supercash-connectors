@@ -2,7 +2,7 @@
 
 Official Supercash MCP server manifests, IDE connectors, and agent skills for VS Code / GitHub Copilot, Cursor, Claude Code, Grok / Grok Build, Muse, Antigravity, and `npx skills`.
 
-> **Release status:** initial release for **staging/sandbox only**. The staging MCP server is live at `https://mcp.staging.supercash.io/mcp`. The production MCP server `https://mcp.supercash.io/mcp` is **coming soon**; do not point clients at it yet.
+> **Release status:** initial release for **staging/sandbox only**. The staging MCP server is live at `https://mcp.staging.supercash.io/`. The production MCP server `https://mcp.supercash.io/` is **coming soon**; do not point clients at it yet.
 >
 > Nothing in this repository is a marketplace listing yet. Marketplace submissions will be announced here.
 
@@ -23,8 +23,8 @@ No credentials, API keys, or client registrations are stored in this repository,
 
 | Environment | MCP server URL | Developer portal | Status |
 | --- | --- | --- | --- |
-| `staging/sandbox` (default) | `https://mcp.staging.supercash.io/mcp` | [staging.supercash.io/dashboard](https://staging.supercash.io/dashboard/) | Live |
-| `production` | `https://mcp.supercash.io/mcp` | [supercash.io](https://supercash.io) | Coming soon |
+| `staging/sandbox` (default) | `https://mcp.staging.supercash.io/` | [staging.supercash.io/dashboard](https://staging.supercash.io/dashboard/) | Live |
+| `production` | `https://mcp.supercash.io/` | [supercash.io](https://supercash.io) | Coming soon |
 
 The developer portal dashboard has an environment selector (**staging/sandbox** vs **production**). Every manifest in this repository targets staging/sandbox. Choose production only after it is announced as live, and always use a separate MCP profile and a fresh sign-in for it. Never reuse a staging authorization for production, and never fall back from one environment to the other automatically.
 
@@ -57,7 +57,7 @@ The `-g` flag installs globally. Most agents (Cursor, GitHub Copilot, Gemini CLI
 ### VS Code / GitHub Copilot
 
 1. Open the Command Palette and run **MCP: Add Server**, then choose **HTTP**.
-2. Enter `https://mcp.staging.supercash.io/mcp` and the server ID `supercash-staging`.
+2. Enter `https://mcp.staging.supercash.io/` and the server ID `supercash-staging`.
 3. Choose where to save it (user profile or workspace `.vscode/mcp.json`) and start the server. VS Code opens the browser for the Supercash sign-in.
 
 Workspace `.vscode/mcp.json`:
@@ -67,7 +67,7 @@ Workspace `.vscode/mcp.json`:
   "servers": {
     "supercash-staging": {
       "type": "http",
-      "url": "https://mcp.staging.supercash.io/mcp"
+      "url": "https://mcp.staging.supercash.io/"
     }
   }
 }
@@ -83,7 +83,7 @@ Add the server to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (project):
 {
   "mcpServers": {
     "supercash-staging": {
-      "url": "https://mcp.staging.supercash.io/mcp"
+      "url": "https://mcp.staging.supercash.io/"
     }
   }
 }
@@ -96,7 +96,7 @@ Then open **Cursor Settings > MCP**, enable `supercash-staging`, and complete th
 Add the remote server:
 
 ```sh
-claude mcp add --transport http supercash-staging https://mcp.staging.supercash.io/mcp
+claude mcp add --transport http supercash-staging https://mcp.staging.supercash.io/
 ```
 
 Then run `/mcp` inside Claude Code and choose **Authenticate** for `supercash-staging`.
@@ -110,12 +110,12 @@ claude plugin install supercash@supercash
 
 ### Grok / Grok Build
 
-- **Grok (grok.com):** go to [grok.com/connectors](https://grok.com/connectors), choose **New Connector > Custom**, enter `https://mcp.staging.supercash.io/mcp`, and complete the OAuth sign-in.
+- **Grok (grok.com):** go to [grok.com/connectors](https://grok.com/connectors), choose **New Connector > Custom**, enter `https://mcp.staging.supercash.io/`, and complete the OAuth sign-in.
 - **Grok Build:** use the same MCP configuration as Cursor (`mcp.json` above) and install the skill with `npx skills add super-cash/supercash-connectors -g`. The Cursor plugin format in this repository is the format used by the Grok Build plugin marketplace.
 
 ### Muse
 
-Muse supports MCP connectors with OAuth and PKCE. Add `https://mcp.staging.supercash.io/mcp` as a custom MCP connector where your Muse workspace allows it, and complete the Supercash sign-in. A Muse Connector Platform listing is planned; direct plugin installation from this repository is not verified yet.
+Muse supports MCP connectors with OAuth and PKCE. Add `https://mcp.staging.supercash.io/` as a custom MCP connector where your Muse workspace allows it, and complete the Supercash sign-in. A Muse Connector Platform listing is planned; direct plugin installation from this repository is not verified yet.
 
 ### Antigravity
 
@@ -131,7 +131,7 @@ Or add the server manually to your Antigravity MCP configuration (`mcp_config.js
 {
   "mcpServers": {
     "supercash-staging": {
-      "serverUrl": "https://mcp.staging.supercash.io/mcp"
+      "serverUrl": "https://mcp.staging.supercash.io/"
     }
   }
 }
@@ -139,7 +139,7 @@ Or add the server manually to your Antigravity MCP configuration (`mcp_config.js
 
 ## MCP Registry
 
-`server.json` declares the remote Streamable HTTP server `io.github.super-cash/supercash` for the staging/sandbox release. When production is deployed, the production remote `https://mcp.supercash.io/mcp` will be added or switched in. Publishing to the registry is a separate, approved step.
+`server.json` declares the remote Streamable HTTP server `io.github.super-cash/supercash` for the staging/sandbox release. When production is deployed, the production remote `https://mcp.supercash.io/` will be added or switched in. Publishing to the registry is a separate, approved step.
 
 ## Security
 
