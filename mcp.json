@@ -2,7 +2,7 @@
   "mcpServers": {
     "supercash-staging": {
       "type": "http",
-      "url": "https://mcp.staging.supercash.io/mcp"
+      "url": "https://mcp.staging.supercash.io/"
     }
   }
 }
