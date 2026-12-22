@@ -8,7 +8,7 @@
     {
       "name": "supercash",
       "source": "./",
-      "description": "Supercash agent skill and staging/sandbox MCP server configuration.",
+      "description": "Supercash MCP (OAuth 2.1 + PKCE) and Supercash Docs (anonymous, read-only docs_* tools) for staging.",
       "version": "0.1.0"
     }
   ]

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.super-cash/supercash-docs",
+  "title": "Supercash Docs",
+  "description": "Anonymous, read-only Supercash documentation for staging. Only docs_* tools are available.",
+  "version": "0.1.0",
+  "websiteUrl": "https://staging.supercash.io/docs/ai-mcp/",
+  "repository": {
+    "url": "https://github.com/super-cash/supercash-connectors",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.staging.supercash.io/docs"
+    }
+  ]
+}
