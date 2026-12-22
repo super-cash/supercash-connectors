@@ -2,6 +2,9 @@
   "mcpServers": {
     "supercash-staging": {
       "serverUrl": "https://mcp.staging.supercash.io/"
+    },
+    "supercash-docs-staging": {
+      "serverUrl": "https://mcp.staging.supercash.io/docs"
     }
   }
 }

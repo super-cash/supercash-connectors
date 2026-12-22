@@ -2,7 +2,7 @@
   "name": "supercash",
   "displayName": "Supercash",
   "version": "0.1.0",
-  "description": "Supercash agent skill and staging/sandbox MCP server configuration for payments integration (Pix, card, Stripe, Pagar.me, PagBank, Bridge, Binance).",
+  "description": "Supercash MCP (OAuth 2.1 + PKCE) and Supercash Docs (anonymous, read-only docs_* tools) for staging.",
   "author": {
     "name": "Supercash",
     "url": "https://supercash.io"

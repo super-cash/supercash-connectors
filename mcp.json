@@ -3,6 +3,10 @@
     "supercash-staging": {
       "type": "http",
       "url": "https://mcp.staging.supercash.io/"
+    },
+    "supercash-docs-staging": {
+      "type": "http",
+      "url": "https://mcp.staging.supercash.io/docs"
     }
   }
 }
